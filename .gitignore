@@ -1,0 +1,26 @@
+# Generated datasets, local experiment profiles and plots
+*.csv
+/data_all/
+/data_pulse_loss/
+/figures/
+/runs/
+/local/
+*.local.json
+*_visualization.png
+!/examples/preview/data_all/Radar01_SignalA_ALL.csv
+!/examples/preview/data_pulse_loss/Radar01_SignalA_KEPT.csv
+!/examples/preview/data_pulse_loss/Radar01_SignalA_LOST.csv
+!/examples/preview/figures/Radar01_SignalA_visualization.png
+
+# Python and editors
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
